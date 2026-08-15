@@ -1,0 +1,34 @@
+{
+  "gerado_em": "2026-08-15",
+  "total_transacoes_validas": 15,
+  "total_transacoes_invalidas": 6,
+  "resumo_mensal": {
+    "2026-01": {
+      "quantidade": 4,
+      "total_credito": 3750.0,
+      "total_debito": 226.4,
+      "saldo": 3523.6,
+      "media": 994.1,
+      "maior_valor": 3500.0,
+      "menor_valor": 45.9
+    },
+    "2026-02": {
+      "quantidade": 4,
+      "total_credito": 27500.0,
+      "total_debito": 440.0,
+      "saldo": 27060.0,
+      "media": 6985.0,
+      "maior_valor": 15000.0,
+      "menor_valor": 120.0
+    },
+    "2026-03": {
+      "quantidade": 7,
+      "total_credito": 5550.0,
+      "total_debito": 1089.9,
+      "saldo": 4460.1,
+      "media": 948.56,
+      "maior_valor": 3500.0,
+      "menor_valor": 99.9
+    }
+  }
+}
